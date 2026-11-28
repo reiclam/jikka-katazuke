@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jikka-katazuke.reiclam.com/sitemap.xml

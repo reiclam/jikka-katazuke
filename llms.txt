@@ -1,0 +1,17 @@
+# AI実家片付け相談室
+
+> 離れて暮らす親の家の片付けを、帰省回数に合わせた計画・部屋別の順番・親との話し方で案内する専門メディア。業者に頼む前に家族で進める段取りを助けます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://jikka-katazuke.reiclam.com/
+- https://jikka-katazuke.reiclam.com/plan/
+- https://jikka-katazuke.reiclam.com/room/
+- https://jikka-katazuke.reiclam.com/talk/
+- https://jikka-katazuke.reiclam.com/check/（業者見積もりの契約前チェックシート13項目。当サイトは業者から紹介料を受け取っていません）
+- https://jikka-katazuke.reiclam.com/set/
+- https://jikka-katazuke.reiclam.com/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

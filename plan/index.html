@@ -1,16 +1,79 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>実家片付け計画メーカー｜帰省回数から計画を作る｜AI実家片付け相談室</title><meta name="description" content="帰省できる回数・人数・家の広さから、片付けの段階計画を表示します。個人情報なし。"><link rel="canonical" href="https://jikka-katazuke.reiclam.com/plan/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="AI実家片付け相談室"><meta property="og:title" content="実家片付け計画メーカー｜帰省回数から計画を作る｜AI実家片付け相談室"><meta property="og:description" content="帰省できる回数・人数・家の広さから、片付けの段階計画を表示します。個人情報なし。"><meta property="og:url" content="https://jikka-katazuke.reiclam.com/plan/"><meta name="twitter:card" content="summary_large_image">
+<title>実家片付け計画メーカー（完成形）｜総額・帰省回数・日数が一度で分かる｜AI実家片付け相談室</title><meta name="description" content="8つの質問に答えるだけで、家族だけ・一部業者・業者一括の3方式について、総額の目安・作業日数・帰省回数を計算し、次の帰省でやることまで計画書にします。無料・登録不要・個人情報なし。"><link rel="canonical" href="https://jikka-katazuke.reiclam.com/plan/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI実家片付け相談室"><meta property="og:title" content="実家片付け計画メーカー（完成形）｜総額・帰省回数・日数が一度で分かる｜AI実家片付け相談室"><meta property="og:description" content="3方式の総額・日数・帰省回数を一度の入力で計算し、計画書まで作ります。無料・登録不要。"><meta property="og:url" content="https://jikka-katazuke.reiclam.com/plan/"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI実家片付け相談室", "url": "https://jikka-katazuke.reiclam.com/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true});
 function helped(a,e){try{gtag('event','helped_action',Object.assign({site:'jikka-katazuke',action_type:a},e||{}));gtag('event',a,Object.assign({site:'jikka-katazuke'},e||{}))}catch(x){}}</script>
-<link rel="stylesheet" href="/style.css"><meta property="og:image" content="https://jikka-katazuke.reiclam.com/ogp.jpg"><meta name="twitter:image" content="https://jikka-katazuke.reiclam.com/ogp.jpg"></head><body>
+<link rel="stylesheet" href="/style.css"><meta property="og:image" content="https://jikka-katazuke.reiclam.com/ogp.jpg"><meta name="twitter:image" content="https://jikka-katazuke.reiclam.com/ogp.jpg">
+<style>@media print{header,footer,.no-print{display:none!important}body{background:#fff}.card{border:none}}</style></head><body>
 <header><a class="logo" href="/">AI実家片付け相談室</a><nav><a href="/plan/">片付け計画</a><a href="/room/">部屋別の順番</a><a href="/talk/">親との話し方</a><a href="/set/">予算別セット</a><a href="/about/">運営者</a></nav></header><main>
-<h1>実家片付け計画メーカー（無料）</h1>
-<div class="card"><label>帰省できる頻度</label><select id="a"><option value="m">月1回程度</option><option value="s">年2〜3回</option><option value="r">年1回以下（遠方）</option></select>
-<label>作業できる人数</label><select id="b"><option value="1">1人</option><option value="2">2人以上</option></select>
-<label>親の様子</label><select id="c"><option value="genki">元気で一緒に作業できる</option><option value="yukkuri">体力に不安・ゆっくり進めたい</option></select>
-<p><button class="btn2" onclick="run()">計画を作る</button></p><div id="out"></div></div>
-<script>function run(){var t='<strong>第1回</strong>：貴重品・重要書類の場所確認と、写真に残す（通帳・保険証券・年金関係・不動産書類）。<br><strong>第2回</strong>：台所か洗面所など、判断がしやすい場所から1部屋。<br><strong>第3回以降</strong>：思い出品（アルバム等）は最後に回し、大型・不用品は自治体の粗大ごみ日程に合わせて計画。';if(a.value=='r')t+='<br>遠方の場合：1回の滞在を「確認の日」と「作業の日」に分け、処分は帰省日程から逆算して予約を入れるのが失敗しない段取りです。';if(c.value=='yukkuri')t+='<br>親のペース優先：1回の作業は2時間までを目安にし、判断は親に委ねる場面を残してください。';if(b.value=='2')t+='<br>2人以上：1人は親と一緒に確認係、1人は運び出し係に分けると進みが早くなります。';out.innerHTML='<div class=note>'+t+'</div>';helped('plan_created',{});}</script>
+<h1>実家片付け計画メーカー（無料・登録不要）</h1>
+<p>8つの質問に答えるだけで、<strong>家族だけ／一部業者／業者一括</strong>の3方式について、総額の目安・作業日数・帰省回数を計算し、「次の帰省で何をするか」の計画書まで作ります。入力はブラウザの中だけで処理し、送信も保存もしません。業者から電話がかかってくることもありません。</p>
+<div class="card no-print">
+<label>1. 片付けを始めるきっかけ・期限</label><select id="kikkake"><option value="none">期限はない（生前整理として少しずつ）</option><option value="kisei">次の帰省（年末年始など）で進めたい</option><option value="soon">親の入院・施設入所が近い</option><option value="deadline">退去・売却など期限が決まっている</option></select>
+<label>2. 実家の間取り</label><select id="size"><option value="1">マンション・1K〜2DK</option><option value="2">3LDK前後・小ぶりな一軒家</option><option value="3">一軒家（4LDK以上・物置や庭あり）</option></select>
+<label>3. 荷物の量</label><select id="amount"><option value="0.7">少なめ（収納に収まっている）</option><option value="1">ふつう（部屋ごとに物がある）</option><option value="1.5">多い（床や通路にも物がある）</option></select>
+<label>4. 親の様子</label><select id="agree"><option value="with">元気で、一緒に進められる</option><option value="persuade">まだ説得中・話し合いが必要</option><option value="absent">親は入院中・施設などで不在</option></select>
+<label>5. 片道の交通費（目安）</label><select id="fare"><option value="0">ほぼ0円（近い・車で行ける）</option><option value="5000">約5,000円</option><option value="15000">約15,000円</option><option value="30000">約30,000円</option></select>
+<label>6. 作業できる人数</label><select id="people"><option value="1">1人</option><option value="2">2人</option><option value="3">3人以上</option></select>
+<label>7. 1回の滞在で作業できる日数</label><select id="stay"><option value="1">日帰り〜1日</option><option value="2">2日</option><option value="3">3日以上</option></select>
+<label>8. 期限までの期間</label><select id="span"><option value="12">1年くらいある</option><option value="6">半年ほど</option><option value="3">3か月以内</option><option value="1">1か月以内</option></select>
+<p><button class="btn2" onclick="run()">総額と計画を計算する</button></p>
+</div>
+<div id="out"></div>
+<script>
+function yen(n){return Math.round(n/1000)*1000}
+function fmt(n){return yen(n).toLocaleString('ja-JP')+'円'}
+function rng(a,b){return fmt(a)+'〜'+fmt(b)}
+function run(){
+var V=parseFloat(size.value)*parseFloat(amount.value); // 物量 0.7〜4.5
+var peopleN=parseInt(people.value), stayN=parseInt(stay.value), fareN=parseInt(fare.value);
+// 業者一括の相場の目安（間取り別ベース×物量係数）。出典のない一般的な目安として表示する
+var base={1:[50000,150000],2:[120000,350000],3:[250000,700000]}[size.value];
+var amtF={0.7:0.8,1:1,1.5:1.3}[amount.value];
+var fullLow=base[0]*amtF, fullHigh=base[1]*amtF;
+// 家族だけ：道具・消耗品＋自治体処分の目安＋交通費
+var toolsLow=5000, toolsHigh=20000;
+var dispLow=3000*V, dispHigh=9000*V; // 粗大ごみ等の処分費の目安（自治体で大きく異なる）
+var dSelf=Math.max(1,Math.ceil(V*2.5/peopleN));
+var tSelf=Math.ceil(dSelf/stayN);
+var selfLow=toolsLow+dispLow+fareN*2*tSelf, selfHigh=toolsHigh+dispHigh+fareN*2*tSelf;
+// 一部業者：大型・重い物だけ回収（物量で変わる目安）＋残りの自力分
+var partFeeLow=20000*V/2+10000, partFeeHigh=40000*V/2+20000;
+var dPart=Math.max(1,Math.ceil(dSelf*0.5)), tPart=Math.ceil(dPart/stayN);
+var partLow=partFeeLow+(toolsLow+dispLow)*0.5+fareN*2*tPart, partHigh=partFeeHigh+(toolsHigh+dispHigh)*0.5+fareN*2*tPart;
+// 業者一括：立会いの帰省1〜2回＋交通費
+var tFull=(V>3?2:1);
+var fullTLow=fullLow+fareN*2*tFull, fullTHigh=fullHigh+fareN*2*tFull;
+// おすすめ判定
+var rec, recWhy;
+if(kikkake.value=='deadline'||kikkake.value=='soon'){ rec='一部業者 または 業者一括'; recWhy='期限がある場合は、自力だけで間に合わせる計画がいちばん崩れやすい組み合わせです。重い物・粗大な物から業者に任せ、貴重品の確認と判断が要る物だけ家族で進めるのが現実的です。見積もりを取る前に、契約前チェックシートで追加料金の条件を確認してください。';}
+else if(agree.value=='persuade'){ rec='家族だけ（まず話し合いから）'; recWhy='親の同意がまだ取れていない段階で業者を入れると、話がこじれやすい順番です。まず「残すものを決める」話し合いから始め、処分は同意が取れた場所だけにしてください。';}
+else if(V>=3&&peopleN==1){ rec='一部業者'; recWhy='物量が多く作業が1人だと、家族だけでは帰省回数が増えて交通費と負担が膨らみます。大型家具・家電だけ業者に任せると、総額と日数のバランスが取れます。';}
+else { rec='家族だけ'; recWhy='期限の圧力がなく、人数と物量のバランスが取れています。自治体の粗大ごみ日程に合わせて帰省を組むと、処分費を抑えて進められます。';}
+var spanN=parseInt(span.value);
+var warn=(tSelf>spanN*2)?'<p><strong>注意</strong>：家族だけの場合、必要な帰省回数（'+tSelf+'回）が期限までの期間に対して多めです。一部業者との併用も比べてください。</p>':'';
+var plan='<h3>次の帰省でやること（計画書）</h3><ol>'
++'<li><strong>帰省前</strong>：捨ててはいけないもの（権利書・通帳・印鑑・遺言・契約書類）の置き場所を親に確認する。自治体の粗大ごみ収集日と申込方法を調べ、帰省日に合わせて予約する。</li>'
++'<li><strong>1日目</strong>：貴重品・重要書類の場所確認と写真撮影。判断がしやすい場所（台所・洗面所）から1か所だけ手をつける。</li>'
++(stayN>=2?'<li><strong>2日目以降</strong>：大型・不用品を自治体の日程に合わせて搬出。思い出品（アルバム等）は最後に回す。</li>':'')
++'<li><strong>帰省の終わり</strong>：進んだ場所と次回の続きを家族で共有し、次の帰省日を決めて帰る。</li></ol>';
+var h='<div class="card"><h2>計算結果：3方式の比較</h2>'
++'<table><tr><th>方式</th><th>総額の目安</th><th>作業日数</th><th>帰省回数</th></tr>'
++'<tr><td>家族だけ</td><td>'+rng(selfLow,selfHigh)+'</td><td>約'+dSelf+'日</td><td>約'+tSelf+'回</td></tr>'
++'<tr><td>一部業者（大型だけ任せる）</td><td>'+rng(partLow,partHigh)+'</td><td>約'+dPart+'日</td><td>約'+tPart+'回</td></tr>'
++'<tr><td>業者一括</td><td>'+rng(fullTLow,fullTHigh)+'</td><td>業者が1〜2日</td><td>立会い約'+tFull+'回</td></tr></table>'
++'<p><strong>わが家へのおすすめ：'+rec+'</strong></p><p>'+recWhy+'</p>'+warn
++'<div class="note"><strong>金額について</strong>：表示した金額は、一般的な相場の目安です（出典のある確定価格ではありません）。粗大ごみ等の処分費は自治体によって大きく異なり、業者の料金は現地見積もりで決まります。確定額ではなく「方式を選ぶための物差し」として使ってください。業者に見積もりを取る場合は、契約前チェックシート（13項目）で追加料金の条件を確認してから契約してください。</div>'
++plan
++'<p class="no-print"><button class="btn2" onclick="window.print()">この計画書を印刷する</button> <button class="btn2" onclick="copyPlan()">計画をコピーして家族に送る</button></p>'
++'<p class="no-print"><a href="/check/">契約前チェックシート（13項目）へ</a> ／ <a href="/talk/">親との話し方へ</a> ／ <a href="/room/">部屋別の順番へ</a></p></div>';
+out.innerHTML=h;
+window._planText='おすすめ：'+rec+'／家族だけ '+rng(selfLow,selfHigh)+'（帰省約'+tSelf+'回）／一部業者 '+rng(partLow,partHigh)+'（帰省約'+tPart+'回）／業者一括 '+rng(fullTLow,fullTHigh)+' ※金額は相場の目安です。AI実家片付け相談室 https://jikka-katazuke.reiclam.com/plan/';
+helped('plan_completed',{method:'full'});
+}
+function copyPlan(){ if(!window._planText)return; navigator.clipboard&&navigator.clipboard.writeText(window._planText); helped('plan_shared',{}); alert('計画をコピーしました。家族への連絡に貼って使ってください。');}
+</script>
+<div class="card"><h2>この計算の考え方</h2><p>総額は「道具・消耗品＋処分費＋交通費＋業者費」の合計で比べています。売り手のページでは方式ごとの料金しか分からず、家1軒を片付け切る総額は出てきません。このサイトは消費者の側に立って、方式を選ぶための物差しを先に置きます。業者に頼む方が合理的なら、そう表示します。何も買わなくてよい場合は、何も買わなくてよいと表示します。</p><p>業者からの紹介料は受け取りません。楽天市場の商品リンクにはアフィリエイト報酬があります（PR）。</p></div>
 </main><footer><p><strong>AI実家片付け相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。</p><p><a href="/about/">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。チェック機能では名前・メールアドレス・住所を取得しません（ブラウザ内処理のみ）。</p></footer></body></html>

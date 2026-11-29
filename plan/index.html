@@ -6,7 +6,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true});
 function helped(a,e){try{gtag('event','helped_action',Object.assign({site:'jikka-katazuke',action_type:a},e||{}));gtag('event',a,Object.assign({site:'jikka-katazuke'},e||{}))}catch(x){}}</script>
 <link rel="stylesheet" href="/style.css"><meta property="og:image" content="https://jikka-katazuke.reiclam.com/ogp.jpg"><meta name="twitter:image" content="https://jikka-katazuke.reiclam.com/ogp.jpg">
-<style>@media print{header,footer,.no-print{display:none!important}body{background:#fff}.card{border:none}}</style></head><body>
+<style>@media print{header,footer,.no-print{display:none!important}body{background:#fff}.card{border:none}}@media(max-width:600px){th,td{font-size:13px;padding:6px 6px}.tblwrap{overflow-x:auto}}</style></head><body>
 <header><a class="logo" href="/">AI実家片付け相談室</a><nav><a href="/plan/">片付け計画</a><a href="/room/">部屋別の順番</a><a href="/talk/">親との話し方</a><a href="/set/">予算別セット</a><a href="/about/">運営者</a></nav></header><main>
 <h1>実家片付け計画メーカー（無料・登録不要）</h1>
 <p>8つの質問に答えるだけで、<strong>家族だけ／一部業者／業者一括</strong>の3方式について、総額の目安・作業日数・帰省回数を計算し、「次の帰省で何をするか」の計画書まで作ります。入力はブラウザの中だけで処理し、送信も保存もしません。業者から電話がかかってくることもありません。</p>
@@ -60,10 +60,10 @@ var plan='<h3>次の帰省でやること（計画書）</h3><ol>'
 +(stayN>=2?'<li><strong>2日目以降</strong>：大型・不用品を自治体の日程に合わせて搬出。思い出品（アルバム等）は最後に回す。</li>':'')
 +'<li><strong>帰省の終わり</strong>：進んだ場所と次回の続きを家族で共有し、次の帰省日を決めて帰る。</li></ol>';
 var h='<div class="card"><h2>計算結果：3方式の比較</h2>'
-+'<table><tr><th>方式</th><th>総額の目安</th><th>作業日数</th><th>帰省回数</th></tr>'
++'<div class=tblwrap><table><tr><th>方式</th><th>総額の目安</th><th>作業日数</th><th>帰省回数</th></tr>'
 +'<tr><td>家族だけ</td><td>'+rng(selfLow,selfHigh)+'</td><td>約'+dSelf+'日</td><td>約'+tSelf+'回</td></tr>'
 +'<tr><td>一部業者（大型だけ任せる）</td><td>'+rng(partLow,partHigh)+'</td><td>約'+dPart+'日</td><td>約'+tPart+'回</td></tr>'
-+'<tr><td>業者一括</td><td>'+rng(fullTLow,fullTHigh)+'</td><td>業者が1〜2日</td><td>立会い約'+tFull+'回</td></tr></table>'
++'<tr><td>業者一括</td><td>'+rng(fullTLow,fullTHigh)+'</td><td>業者が1〜2日</td><td>立会い約'+tFull+'回</td></tr></table></div>'
 +'<p><strong>わが家へのおすすめ：'+rec+'</strong></p><p>'+recWhy+'</p>'+warn
 +'<div class="note"><strong>金額について</strong>：表示した金額は、一般的な相場の目安です（出典のある確定価格ではありません）。粗大ごみ等の処分費は自治体によって大きく異なり、業者の料金は現地見積もりで決まります。確定額ではなく「方式を選ぶための物差し」として使ってください。業者に見積もりを取る場合は、契約前チェックシート（13項目）で追加料金の条件を確認してから契約してください。</div>'
 +plan
